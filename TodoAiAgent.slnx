@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TodoAiAgent/TodoAiAgent.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TodoAiAgent.Tests/TodoAiAgent.Tests.csproj" />
+  </Folder>
+</Solution>
